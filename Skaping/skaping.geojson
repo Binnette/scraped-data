@@ -1574,20 +1574,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.104862,
-          42.472723
-        ]
-      },
-      "properties": {
-        "contact:webcam": "http://www.skaping.com/cambredaze/eyne",
-        "man_made": "surveillance"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.118214,
           42.472654
         ]
@@ -1817,7 +1803,7 @@
         ]
       },
       "properties": {
-        "contact:webcam": "http://www.skaping.com/chalets-iraty/",
+        "contact:webcam": "http://www.skaping.com/chalets-iraty",
         "man_made": "surveillance"
       }
     },
@@ -2448,20 +2434,6 @@
       },
       "properties": {
         "contact:webcam": "http://www.skaping.com/crans-montana/la-tsa",
-        "man_made": "surveillance"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.481973,
-          46.331181
-        ]
-      },
-      "properties": {
-        "contact:webcam": "http://www.skaping.com/crans-montana/cryder",
         "man_made": "surveillance"
       }
     },
@@ -3898,6 +3870,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.98666096,
+          48.03018796
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/la-bresse/la-lande",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.94394946,
           48.0517688
         ]
@@ -4136,20 +4122,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.17570684,
-          42.90884426
-        ]
-      },
-      "properties": {
-        "contact:webcam": "http://www.skaping.com/grandtourmalet/lamongievillage/historique",
-        "man_made": "surveillance"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.70473397,
           45.18396519
         ]
@@ -4374,6 +4346,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.89493752,
+          43.07899701
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/la-seyne-sur-mer/plage-des-sablettes",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.89493752,
+          43.07899701
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/la-seyne-sur-mer/plage-des-sablettes/video",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.608442,
           45.417719
         ]
@@ -4408,6 +4408,20 @@
       },
       "properties": {
         "contact:webcam": "http://www.skaping.com/la-toussuire/front-de-neige",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.25595748,
+          45.255695
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/la-toussuire/front-de-neige/video",
         "man_made": "surveillance"
       }
     },
@@ -5248,20 +5262,6 @@
       },
       "properties": {
         "contact:webcam": "http://www.skaping.com/le-touquet/poste-central/vue-sud",
-        "man_made": "surveillance"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.172041,
-          44.996556
-        ]
-      },
-      "properties": {
-        "contact:webcam": "https://www.skaping.com/les2alpes/2600m",
         "man_made": "surveillance"
       }
     },
@@ -9470,6 +9470,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.95720142,
+          44.79813969
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/queyras/abries/gilly",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.75558944,
+          44.77824254
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/queyras/arvieux/2105",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8081975,
+          44.6233768
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/queyras/ceillac/sommet",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.88520908,
+          44.70830097
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/queyras/molines-st-veran/cassettes",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.10029163,
           47.48895798
         ]
@@ -10674,6 +10730,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.24659157,
+          42.83209208
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/saint-lary/soumaye/live",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.23747206,
           42.82880292
         ]
@@ -11304,8 +11374,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.46382332,
-          46.26995839
+          6.48109138,
+          46.37418418
         ]
       },
       "properties": {
@@ -11912,6 +11982,20 @@
       },
       "properties": {
         "contact:webcam": "http://www.skaping.com/valthorens/stade",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.573511,
+          45.297104
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/valthorens/snowcam/2026/",
         "man_made": "surveillance"
       }
     },
@@ -12640,6 +12724,20 @@
       },
       "properties": {
         "contact:webcam": "http://www.skaping.com/verbier/hotel-w",
+        "man_made": "surveillance"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.30790481,
+          48.62264099
+        ]
+      },
+      "properties": {
+        "contact:webcam": "http://www.skaping.com/wangenbourg-engenthal",
         "man_made": "surveillance"
       }
     },
